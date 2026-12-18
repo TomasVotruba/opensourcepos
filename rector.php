@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Rector\CodeQuality\Rector\Equal\UseIdenticalOverEqualWithSameTypeRector;
 use Rector\CodeQuality\Rector\Expression\InlineIfToExplicitIfRector;
 use Rector\Config\RectorConfig;
 use Rector\DeadCode\Rector\ClassMethod\RemoveUnusedPromotedPropertyRector;
@@ -20,6 +21,7 @@ return RectorConfig::configure()
     ->withPreparedSets(deadCode: true, typeDeclarations: true, privatization: true)
     ->withRules([
         RemoveNullArgOnNullDefaultParamRector::class,
+        UseIdenticalOverEqualWithSameTypeRector::class,
         InlineIfToExplicitIfRector::class,
     ])
     ->withSkip([

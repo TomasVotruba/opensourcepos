@@ -303,7 +303,7 @@ class Supplier extends Person
      */
     public function get_category_name(int $supplier_type): string
     {
-        if ($supplier_type == 0) {
+        if ($supplier_type === 0) {
             return lang('Suppliers.goods');
         } else {
             return  lang('Suppliers.cost');
